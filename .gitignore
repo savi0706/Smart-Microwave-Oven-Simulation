@@ -1,0 +1,21 @@
+# Compiled binaries & object files
+*.exe
+*.o
+*.obj
+*.elf
+*.cof
+*.hex
+*.map
+*.sym
+*.lst
+*.p1
+*.pre
+*.sdb
+*.rlf
+*.cmf
+*.d
+
+# MPLAB X build outputs
+MPLAB_Project/build/
+MPLAB_Project/dist/
+MPLAB_Project/nbproject/private/
